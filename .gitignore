@@ -1,0 +1,7 @@
+# virtual environment (large, can be recreated)
+venv/
+# private settings and passwords
+config.json
+.env
+# Python's temporary files
+__pycache__/
